@@ -1,0 +1,17 @@
+{
+  "name": "Vantage.Infrastructure",
+  "rootNamespace": "Vantage.Infrastructure",
+  "references": [
+    "Vantage.Core",
+    "Vantage.Application"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

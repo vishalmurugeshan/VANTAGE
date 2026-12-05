@@ -1,0 +1,20 @@
+{
+  "name": "Vantage.Bootstrap",
+  "rootNamespace": "Vantage.Bootstrap",
+  "references": [
+    "Vantage.Core",
+    "Vantage.Application",
+    "Vantage.Gameplay",
+    "Vantage.Infrastructure",
+    "Vantage.Presentation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
